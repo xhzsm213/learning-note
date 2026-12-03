@@ -12,3 +12,12 @@
 
 - 本地端开发：从网页端clone code 到指定位置 -> 通过vscode对进行编辑 -> save以后通过Git命令(status add . push)上传回到Github    
 - 在vscode里直接可以UI同步Github，注意在提交更改是message一栏要输入内容
+
+##  2026-12-3
+
+- 从GitHub上fork了一个python入门项目，配置本地编译环境并成功运行
+
+- 当环境变量中同时存在多个python.exe，需要调整优先级（但是我调整以后还是会报错，所以我直接将不需要的python环境直接删除了）
+
+- 还没有对新项目的idea，在考虑要不要给这些项目的READme.md做一个中文汉化
+
