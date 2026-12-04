@@ -21,3 +21,12 @@
 
 - 还没有对新项目的idea，在考虑要不要给这些项目的READme.md做一个中文汉化
 
+
+## 2026-12-4
+
+- 尝试安装GitHub上的duoreadme插件翻译README.md来提升我阅读项目的速度，结果需要配置腾讯云的API,由于懒得管理太多账号而放弃
+
+- 直接安装了vscode的comment translate插件，自带的翻译反应速度慢，我又安装了deepseek translate扩展，配置上API以后能快速翻译README文件
+
+- 打开了导师让我买的《深度学习基础与实践》，试图跟上AI的发展，希望后面会有什么进展
+
